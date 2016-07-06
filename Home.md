@@ -77,6 +77,7 @@ So we've got ourselves an open Squid proxy. There doesn't seem to be any quick w
 ***
 ###Proxy Exploration:
 By configuring the local browser to utilize the proxy, we can navigate to http://localhost and get this new resource:
+
 ![](https://raw.githubusercontent.com/mbs3c/sickos1.1-ctf-writeup/master/localhost.png)
 
 **GREAT!** Now let's see what else we can figure out as this clearly looks like it may be the path forward.
